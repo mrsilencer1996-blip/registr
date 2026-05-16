@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Как стать партнёром — BiotechRussia B2B</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --blue:#005AFF;
+  --blue-h:#0047D4;
+  --blue-light:#EEF3FF;
+  --blue-mid:#C8D8FF;
+  --dark:#0A0A0C;
+  --dark2:#111114;
+  --white:#fff;
+  --light:#F4F5F7;
+  --light2:#ECEEF2;
+  --text:#1A1A1F;
+  --muted:#6B6E7A;
+  --border:#E2E4EA;
+}
+html{scroll-behavior:smooth}
+body{background:#fff;color:var(--text);font-family:'Inter',sans-serif;overflow-x:hidden}
+
+/* NAV */
+.nav{background:var(--dark2);border-bottom:1px solid rgba(255,255,255,0.07);position:sticky;top:0;z-index:200}
+.nav-i{max-width:1300px;margin:0 auto;padding:0 40px;display:flex;align-items:center;height:62px}
+.logo{display:flex;align-items:center;text-decoration:none;margin-right:48px;flex-shrink:0}
+.logo-sq{width:34px;height:34px;background:var(--blue);display:flex;align-items:center;justify-content:center;font-family:'Bebas Neue';font-size:20px;color:#fff}
+.logo-tx{display:flex;flex-direction:column;line-height:1;margin-left:8px}
+.logo-nm{font-family:'Oswald';font-size:15px;font-weight:600;color:#fff;letter-spacing:0.05em;text-transform:uppercase}
+.logo-nm b{color:var(--blue)}
+.logo-sm{font-size:9px;color:rgba(255,255,255,0.4);letter-spacing:0.12em;text-transform:uppercase;margin-top:2px}
+.nav-links{display:flex;flex:1;gap:2px}
+.nav-links a{color:rgba(255,255,255,0.55);text-decoration:none;font-size:12.5px;font-weight:600;padding:5px 13px;border-radius:3px;letter-spacing:0.02em;transition:all .2s;white-space:nowrap}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,0.07)}
+.nav-links a.on{color:var(--blue)}
+.nav-r{display:flex;gap:2px;align-items:center;margin-left:auto}
+.ni{width:36px;height:36px;display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,0.5);cursor:pointer;border-radius:3px;transition:all .2s;position:relative}
+.ni:hover{color:#fff;background:rgba(255,255,255,0.08)}
+.badge{position:absolute;top:5px;right:5px;width:13px;height:13px;background:var(--blue);border-radius:50%;font-size:8px;font-weight:700;display:flex;align-items:center;justify-content:center;color:#fff}
+
+/* BREADCRUMB */
+.bc{background:#fff;border-bottom:1px solid var(--border)}
+.bc-i{max-width:1300px;margin:0 auto;padding:12px 40px;display:flex;gap:8px;align-items:center}
+.bc-i a{color:var(--muted);font-size:12px;text-decoration:none}.bc-i a:hover{color:var(--blue)}
+.bc-i span{color:#ccc;font-size:12px}
+.bc-i em{font-size:12px;color:var(--muted);font-style:normal}
+
+/* SHARED */
+.lbl{font-size:11px;font-weight:700;letter-spacing:0.14em;text-transform:uppercase;color:var(--blue);margin-bottom:10px;display:flex;align-items:center;gap:8px}
+.lbl::before{content:'';width:20px;height:2px;background:var(--blue)}
+.th1{font-family:'Bebas Neue';font-size:64px;letter-spacing:0.03em;line-height:0.9;color:var(--text)}
+.th1w{font-family:'Bebas Neue';font-size:64px;letter-spacing:0.03em;line-height:0.9;color:#fff}
+.th2{font-family:'Bebas Neue';font-size:48px;letter-spacing:0.03em;line-height:0.92;color:var(--text)}
+.th2w{font-family:'Bebas Neue';font-size:48px;letter-spacing:0.03em;line-height:0.92;color:#fff}
+.th3{font-family:'Bebas Neue';font-size:36px;letter-spacing:0.03em;line-height:1;color:var(--text)}
+.blue{color:var(--blue)}
+.infobox{background:var(--blue-light);border:1px solid var(--blue-mid);border-left:3px solid var(--blue);padding:13px 18px;border-radius:0 2px 2px 0;font-size:13px;color:#2A4DA0;line-height:1.6;display:flex;gap:10px;align-items:flex-start}
+.infobox svg{flex-shrink:0;margin-top:1px;color:var(--blue)}
+
+/* ── HERO (dark) ── */
+.hero{background:var(--dark);position:relative;overflow:hidden}
+.hero-accent{position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--blue)}
+.hero-bg{position:absolute;right:-30px;top:-80px;font-family:'Bebas Neue';font-size:480px;line-height:1;color:rgba(255,255,255,0.025);pointer-events:none;user-select:none;letter-spacing:-0.05em}
+.hero-i{max-width:1300px;margin:0 auto;padding:72px 40px 80px;display:grid;grid-template-columns:1fr 380px;gap:60px;align-items:start;position:relative}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:11px;font-weight:700;letter-spacing:0.16em;text-transform:uppercase;color:var(--blue);margin-bottom:20px}
+.hero-eyebrow::before{content:'';width:28px;height:2px;background:var(--blue)}
+.hero-h{font-family:'Bebas Neue';font-size:72px;line-height:0.9;letter-spacing:0.02em;color:#fff;margin-bottom:24px}
+.hero-h span{color:var(--blue)}
+.hero-desc{color:rgba(255,255,255,0.55);font-size:15px;line-height:1.75;max-width:520px;margin-bottom:36px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn-prim{background:var(--blue);color:#fff;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:14px 28px;border-radius:2px;text-decoration:none;transition:background .2s;border:none;cursor:pointer;white-space:nowrap}
+.btn-prim:hover{background:var(--blue-h)}
+.btn-sec{background:transparent;color:#fff;font-size:13px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:13px 28px;border-radius:2px;text-decoration:none;transition:all .2s;border:1px solid rgba(255,255,255,0.25);white-space:nowrap}
+.btn-sec:hover{background:rgba(255,255,255,0.08);border-color:rgba(255,255,255,0.4)}
+.hero-note{margin-top:16px;display:flex;gap:10px;align-items:flex-start}
+.hero-note-ico{color:var(--blue);flex-shrink:0;margin-top:1px}
+.hero-note-tx{font-size:12px;color:rgba(255,255,255,0.4);line-height:1.6}
+/* benefits panel */
+.benefits-panel{background:#fff}
+.bp-head{background:var(--blue);padding:18px 24px;font-family:'Oswald';font-size:13px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:#fff;display:flex;align-items:center;gap:10px}
+.bpitem{display:flex;gap:14px;align-items:flex-start;padding:14px 20px;border-bottom:1px solid var(--border);transition:background .2s}
+.bpitem:hover{background:var(--light)}
+.bpitem:last-child{border-bottom:none}
+.bpico{width:36px;height:36px;flex-shrink:0;background:var(--blue-light);border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px}
+.bplbl{font-size:13px;font-weight:700;color:var(--text);margin-bottom:2px}
+.bpdsc{font-size:12px;color:var(--muted);line-height:1.4}
+
+/* ── FOR WHOM (white) ── */
+.forwhom{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.forwhom-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.fw-head{margin-bottom:48px}
+.fw-sub{font-size:15px;color:var(--muted);margin-top:14px;max-width:640px;line-height:1.7}
+.fw-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.fwcard{background:#fff;padding:32px 28px;position:relative;overflow:hidden;transition:background .25s;cursor:default}
+.fwcard:hover{background:var(--light)}
+.fwcard-num{position:absolute;right:12px;top:4px;font-family:'Bebas Neue';font-size:88px;color:rgba(0,0,0,0.04);line-height:1;pointer-events:none;user-select:none}
+.fwcard:hover .fwcard-num{color:rgba(0,90,255,0.06)}
+.fwcard-ico{width:48px;height:48px;background:var(--blue-light);border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px;margin-bottom:16px}
+.fwcard-name{font-family:'Oswald';font-size:16px;font-weight:600;color:var(--text);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.03em}
+.fwcard-desc{font-size:13px;color:var(--muted);line-height:1.6}
+.fwcard-line{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--blue);transition:width .35s}
+.fwcard:hover .fwcard-line{width:100%}
+
+/* ── AFTER REG (light) ── */
+.afterreg{background:var(--light);border-bottom:1px solid var(--border)}
+.afterreg-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.ar-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:48px}
+.arcard{background:#fff;padding:32px 28px;position:relative;overflow:hidden;transition:background .2s}
+.arcard:hover{background:var(--light)}
+.arcard-num{position:absolute;right:12px;top:4px;font-family:'Bebas Neue';font-size:88px;color:rgba(0,0,0,0.04);line-height:1;pointer-events:none;user-select:none}
+.arcard-ico{width:48px;height:48px;background:var(--blue-light);border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px;margin-bottom:18px}
+.arcard-name{font-family:'Oswald';font-size:16px;font-weight:600;color:var(--text);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.02em}
+.arcard-desc{font-size:13px;color:var(--muted);line-height:1.6}
+.arcard-line{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--blue);transition:width .35s}
+.arcard:hover .arcard-line{width:100%}
+
+/* ── STEPS (dark) ── */
+.steps-section{background:var(--dark);position:relative;overflow:hidden}
+.steps-bg{position:absolute;left:-40px;top:-80px;font-family:'Bebas Neue';font-size:420px;color:rgba(255,255,255,0.02);line-height:1;pointer-events:none}
+.steps-i{max-width:1300px;margin:0 auto;padding:80px 40px;position:relative}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,0.08);margin-top:48px}
+.step{background:var(--dark2);padding:36px 28px;position:relative;overflow:hidden;transition:background .2s}
+.step:hover{background:#1A1A20}
+.step-n{font-family:'Bebas Neue';font-size:80px;line-height:0.85;color:var(--blue);opacity:0.25;margin-bottom:20px}
+.step-ico{width:48px;height:48px;background:rgba(0,90,255,0.1);border:1px solid rgba(0,90,255,0.25);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px;margin-bottom:18px}
+.step-name{font-family:'Oswald';font-size:15px;font-weight:600;color:#fff;margin-bottom:8px;text-transform:uppercase;letter-spacing:0.04em}
+.step-desc{font-size:13px;color:rgba(255,255,255,0.45);line-height:1.6}
+.step-line{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--blue);transition:width .35s}
+.step:hover .step-line{width:100%}
+.step-arrow{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-family:'Bebas Neue';font-size:32px;color:rgba(255,255,255,0.06)}
+
+/* ── TWO WAYS (white) ── */
+.twoways{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.twoways-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.tw-head{margin-bottom:48px}
+.tw-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border)}
+.twcard{background:#fff;padding:40px 40px;position:relative;overflow:hidden}
+.twcard-tag{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 12px;border-radius:2px;margin-bottom:20px}
+.twcard-tag.alt{background:var(--light);color:var(--blue);border:1px solid var(--blue-mid)}
+.twcard-title{font-family:'Bebas Neue';font-size:40px;letter-spacing:0.03em;line-height:1;color:var(--text);margin-bottom:14px}
+.twcard-desc{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:24px}
+.twcard-list{display:flex;flex-direction:column;gap:10px}
+.twlist-item{display:flex;gap:10px;font-size:14px;color:var(--muted);align-items:flex-start}
+.twlist-item::before{content:'';width:6px;height:6px;background:var(--blue);border-radius:50%;flex-shrink:0;margin-top:7px}
+.twlist-item strong{color:var(--text);font-weight:700}
+.twcard-bg{position:absolute;right:-10px;bottom:-30px;font-family:'Bebas Neue';font-size:180px;color:rgba(0,0,0,0.03);line-height:1;pointer-events:none}
+
+/* ── CONDITIONS (light) ── */
+.cond{background:var(--light);border-bottom:1px solid var(--border)}
+.cond-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.cond-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--border);margin-top:48px}
+.condcard{background:#fff;padding:40px;position:relative;overflow:hidden}
+.condcard-head{display:flex;align-items:center;gap:14px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--border)}
+.condcard-ico{width:48px;height:48px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:2px;color:#fff;font-size:22px}
+.condcard-ico.base{background:var(--blue)}
+.condcard-ico.ind{background:var(--text)}
+.condcard-title{font-family:'Oswald';font-size:20px;font-weight:600;text-transform:uppercase;letter-spacing:0.04em}
+.condcard-sub{font-size:13px;color:var(--muted);margin-top:2px}
+.cond-list{display:flex;flex-direction:column;gap:12px}
+.cond-item{display:flex;gap:12px;font-size:14px;color:var(--muted);align-items:flex-start}
+.cond-dot{width:22px;height:22px;flex-shrink:0;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.cond-dot.b{background:rgba(0,90,255,0.12);border:1px solid rgba(0,90,255,0.3)}
+.cond-dot.b::after{content:'';width:8px;height:8px;background:var(--blue);border-radius:50%}
+.cond-dot.d{background:rgba(26,26,31,0.08);border:1px solid rgba(26,26,31,0.2)}
+.cond-dot.d::after{content:'';width:8px;height:8px;background:var(--text);border-radius:50%}
+.cond-item-tx strong{color:var(--text);font-weight:700}
+.condcard-bg{position:absolute;right:-10px;bottom:-30px;font-family:'Bebas Neue';font-size:200px;color:rgba(0,0,0,0.025);line-height:1;pointer-events:none}
+
+/* ── ASSORTMENT (white) ── */
+.assort{background:#fff;border-bottom:1px solid var(--border)}
+.assort-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.assort-tabs{display:flex;gap:0;border:1px solid var(--border);border-radius:2px;overflow:hidden;width:fit-content;margin:32px 0 24px}
+.atab{padding:9px 20px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;transition:all .2s;border-right:1px solid var(--border);background:#fff}
+.atab:last-child{border-right:none}
+.atab.on{background:var(--blue);color:#fff}
+.atab:hover:not(.on){background:var(--light)}
+.assort-cats{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.acat{background:var(--light);border:1px solid var(--border);border-radius:2px;padding:7px 14px;font-size:13px;font-weight:600;color:var(--muted);cursor:pointer;transition:all .2s}
+.acat:hover,.acat.on{background:var(--blue-light);border-color:var(--blue-mid);color:var(--blue)}
+.assort-brands{display:flex;gap:12px;flex-wrap:wrap;margin-top:16px}
+.abrand{background:var(--light);border:1px solid var(--border);padding:10px 20px;font-family:'Oswald';font-size:14px;font-weight:600;color:var(--text);cursor:pointer;transition:all .2s;border-radius:2px}
+.abrand:hover,.abrand.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+
+/* ── WHY US (light) ── */
+.whyus{background:var(--light);border-bottom:1px solid var(--border)}
+.whyus-i{max-width:1300px;margin:0 auto;padding:80px 40px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:48px}
+.whycard{background:#fff;padding:32px 28px;position:relative;overflow:hidden;transition:background .2s}
+.whycard:hover{background:var(--light)}
+.whycard-ico{width:48px;height:48px;background:var(--blue-light);border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px;margin-bottom:18px}
+.whycard-name{font-family:'Oswald';font-size:16px;font-weight:600;color:var(--text);margin-bottom:8px;text-transform:uppercase;letter-spacing:0.03em}
+.whycard-desc{font-size:13px;color:var(--muted);line-height:1.6}
+.whycard-num{position:absolute;right:10px;top:4px;font-family:'Bebas Neue';font-size:80px;color:rgba(0,0,0,0.04);line-height:1;pointer-events:none}
+.whycard:hover .whycard-num{color:rgba(0,90,255,0.06)}
+.whycard-line{position:absolute;bottom:0;left:0;height:3px;width:0;background:var(--blue);transition:width .35s}
+.whycard:hover .whycard-line{width:100%}
+
+/* ── STATS (dark) ── */
+.stats{background:var(--dark);position:relative;overflow:hidden}
+.stats-bg{position:absolute;right:-80px;top:-100px;font-family:'Bebas Neue';font-size:400px;color:rgba(255,255,255,0.02);line-height:1;pointer-events:none}
+.stats-i{max-width:1300px;margin:0 auto;padding:60px 40px;display:grid;grid-template-columns:repeat(4,1fr);gap:0;position:relative}
+.stat{padding:0 40px;border-right:1px solid rgba(255,255,255,0.1)}
+.stat:first-child{padding-left:0}
+.stat:last-child{border-right:none}
+.stat-n{font-family:'Bebas Neue';font-size:72px;line-height:0.9;color:#fff}
+.stat-n b{color:var(--blue)}
+.stat-l{font-size:12px;font-weight:600;color:rgba(255,255,255,0.4);letter-spacing:0.06em;text-transform:uppercase;margin-top:10px}
+
+/* ── HELP / FORM (white) ── */
+.help{background:#fff;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.help-i{max-width:1300px;margin:0 auto;padding:80px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.help-col{}
+.help-tag{display:inline-flex;align-items:center;gap:8px;background:var(--blue);color:#fff;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:5px 12px;border-radius:2px;margin-bottom:20px}
+.help-list{display:flex;flex-direction:column;gap:0;margin-top:28px}
+.helpitem{display:flex;gap:14px;padding:18px 0;border-top:1px solid var(--border);align-items:flex-start}
+.helpitem:last-child{border-bottom:1px solid var(--border)}
+.help-ico{width:42px;height:42px;flex-shrink:0;background:var(--blue-light);border:1px solid var(--blue-mid);display:flex;align-items:center;justify-content:center;color:var(--blue);border-radius:2px}
+.help-name{font-size:14px;font-weight:700;color:var(--text);margin-bottom:3px}
+.help-desc{font-size:13px;color:var(--muted);line-height:1.5}
+/* form side */
+.form-card{background:var(--light);border:1px solid var(--border);padding:36px;position:relative;overflow:hidden}
+.form-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--blue)}
+.form-title{font-family:'Bebas Neue';font-size:36px;letter-spacing:0.03em;color:var(--text);margin-bottom:6px}
+.form-sub{font-size:13px;color:var(--muted);margin-bottom:28px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:5px;letter-spacing:0.04em;text-transform:uppercase}
+.field input,.field select{width:100%;background:#fff;border:1px solid var(--border);border-radius:2px;padding:11px 14px;font-size:14px;color:var(--text);font-family:'Inter';outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus{border-color:var(--blue)}
+.field input::placeholder{color:#bbb}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-btn{width:100%;background:var(--blue);color:#fff;font-size:13px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;padding:15px;border-radius:2px;border:none;cursor:pointer;font-family:'Inter';transition:background .2s;margin-top:6px}
+.form-btn:hover{background:var(--blue-h)}
+.form-note{font-size:12px;color:var(--muted);text-align:center;margin-top:12px;line-height:1.5}
+
+/* ── CTA BAND (blue) ── */
+.cta{background:var(--blue);position:relative;overflow:hidden}
+.cta-bg{position:absolute;right:-80px;top:-120px;font-family:'Bebas Neue';font-size:500px;color:rgba(0,0,0,0.07);line-height:1;pointer-events:none}
+.cta-i{max-width:1300px;margin:0 auto;padding:72px 40px;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;position:relative}
+.cta-h{font-family:'Bebas Neue';font-size:60px;line-height:0.9;letter-spacing:0.03em;color:#fff;margin-bottom:16px}
+.cta-d{font-size:15px;color:rgba(255,255,255,0.7);line-height:1.7;margin-bottom:32px}
+.cta-btns{display:flex;gap:12px}
+.cta-benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ctab{background:rgba(255,255,255,0.1);border:1px solid rgba(255,255,255,0.15);padding:16px 18px;border-radius:2px;display:flex;align-items:center;gap:12px}
+.ctab-ico{width:36px;height:36px;flex-shrink:0;background:rgba(255,255,255,0.15);display:flex;align-items:center;justify-content:center;color:#fff;border-radius:2px}
+.ctab-name{font-size:13px;font-weight:700;color:#fff}
+.ctab-sub{font-size:12px;color:rgba(255,255,255,0.6);margin-top:1px}
+
+/* FOOTER */
+.footer{background:var(--dark2);border-top:1px solid rgba(255,255,255,0.07);padding:36px 40px}
+.footer-i{max-width:1300px;margin:0 auto;display:flex;justify-content:space-between;align-items:center}
+.f-logo{font-family:'Bebas Neue';font-size:30px;color:#fff;letter-spacing:0.05em}
+.f-logo b{color:var(--blue)}
+.f-copy{font-size:12px;color:rgba(255,255,255,0.2)}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-i">
+    <a href="#" class="logo">
+      <div class="logo-sq">B</div>
+      <div class="logo-tx">
+        <span class="logo-nm">Biotech<b>Russia</b></span>
+        <span class="logo-sm">B2B-портал</span>
+      </div>
+    </a>
+    <div class="nav-links">
+      <a href="#">Каталог</a>
+      <a href="#">Бренды</a>
+      <a href="#" class="on">Условия работы</a>
+      <a href="#">Оплата и доставка</a>
+      <a href="#">Документы</a>
+      <a href="#">Контакты</a>
+    </div>
+    <div class="nav-r">
+      <div class="ni"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+      <div class="ni" style="position:relative"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg><div class="badge">2</div></div>
+      <div class="ni"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg></div>
+      <div class="ni"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+    </div>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="bc"><div class="bc-i"><a href="#">Главная</a><span>›</span><a href="#">Условия работы</a><span>›</span><em>Как стать партнёром</em></div></div>
+
+<!-- ═══ HERO (dark) ═══ -->
+<div class="hero">
+  <div class="hero-accent"></div>
+  <div class="hero-bg">B2B</div>
+  <div class="hero-i">
+    <div>
+      <div class="hero-eyebrow">Для оптовых покупателей</div>
+      <h1 class="hero-h">Зарегистрируйтесь<br>как партнёр<br><span>BiotechRussia</span><br>и получите доступ<br>к B2B-порталу</h1>
+      <p class="hero-desc">Создайте аккаунт для юридического лица или ИП, пройдите проверку, получите доступ к базовым B2B-ценам и прайс-листу — всё это занимает несколько минут.</p>
+      <div class="hero-btns">
+        <a href="#" class="btn-prim">Зарегистрироваться и узнать оптовые цены</a>
+        <a href="#" class="btn-sec">Войти в B2B-портал</a>
+      </div>
+      <div class="hero-note" style="margin-top:20px">
+        <div class="hero-note-ico"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div class="hero-note-tx">Регистрация занимает несколько минут. Доступ к базовым B2B-ценам и прайс-листу открывается сразу. Для оформления заказа создаётся аккаунт.</div>
+      </div>
+    </div>
+    <!-- benefits panel -->
+    <div class="benefits-panel">
+      <div class="bp-head"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>Что получает партнёр после регистрации</div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div><div class="bplbl">Доступ в B2B-портал</div><div class="bpdsc">Полный каталог с ценами и документами для партнёров.</div></div>
+      </div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div>
+        <div><div class="bplbl">Базовые B2B-цены</div><div class="bpdsc">Актуальные оптовые цены сразу после создания аккаунта.</div></div>
+      </div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 13h6M9 17h6"/></svg></div>
+        <div><div class="bplbl">Оптовый прайс-лист</div><div class="bpdsc">Скачать прайс для работы с товарными позициями.</div></div>
+      </div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+        <div><div class="bplbl">Заказ через веб-форму</div><div class="bpdsc">Удобное оформление заказов напрямую на B2B-портале.</div></div>
+      </div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div><div class="bplbl">Excel-заказ</div><div class="bpdsc">Загрузка заказа через готовый шаблон Excel-файла.</div></div>
+      </div>
+      <div class="bpitem">
+        <div class="bpico"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-3"/></svg></div>
+        <div><div class="bplbl">Бренды BioTechUSA и Scitec</div><div class="bpdsc">Официальная дистрибьюция ведущих спортивных брендов.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ FOR WHOM (white) ═══ -->
+<div class="forwhom">
+  <div class="forwhom-i">
+    <div class="fw-head">
+      <div class="lbl">Целевая аудитория</div>
+      <div class="th1">Для кого создан<br>B2B-портал</div>
+      <div class="fw-sub">Мы работаем с компаниями и ИП, которые закупают спортивное питание, витамины и БАДы для розничной торговли, онлайн-продаж, фитнес-проектов, маркетплейсов и регулярных оптовых закупок.</div>
+    </div>
+    <div class="fw-grid">
+      <div class="fwcard">
+        <div class="fwcard-num">01</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <div class="fwcard-name">Розничные магазины</div>
+        <div class="fwcard-desc">Для пополнения ассортимента спортивного питания, витаминов и БАД в B2B2C.</div>
+        <div class="fwcard-line"></div>
+      </div>
+      <div class="fwcard">
+        <div class="fwcard-num">02</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+        <div class="fwcard-name">Интернет-магазины</div>
+        <div class="fwcard-desc">Для регулярных закупок и работы с актуальными товарными позициями онлайн.</div>
+        <div class="fwcard-line"></div>
+      </div>
+      <div class="fwcard">
+        <div class="fwcard-num">03</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="1" y="3" width="15" height="13" rx="2"/><path d="M16 8h4a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1v-3"/></svg></div>
+        <div class="fwcard-name">Продавцы на маркетплейсах</div>
+        <div class="fwcard-desc">Для развития продаж и работы с актуальными товарными позициями и документами.</div>
+        <div class="fwcard-line"></div>
+      </div>
+      <div class="fwcard">
+        <div class="fwcard-num">04</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <div class="fwcard-name">Фитнес-клубы и студии</div>
+        <div class="fwcard-desc">Для продажи ассортимента клиентам и его внутреннего использования.</div>
+        <div class="fwcard-line"></div>
+      </div>
+      <div class="fwcard">
+        <div class="fwcard-num">05</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="fwcard-name">Региональные партнёры</div>
+        <div class="fwcard-desc">Для развития продаж в регионах, регулярных закупок и дилерских отношений.</div>
+        <div class="fwcard-line"></div>
+      </div>
+      <div class="fwcard">
+        <div class="fwcard-num">06</div>
+        <div class="fwcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+        <div class="fwcard-name">Корпоративные клиенты</div>
+        <div class="fwcard-desc">Для закупки продукции для сотрудников, мероприятий или внутренних программ.</div>
+        <div class="fwcard-line"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ AFTER REG (light) ═══ -->
+<div class="afterreg">
+  <div class="afterreg-i">
+    <div class="lbl">После создания аккаунта</div>
+    <div class="th1">Что доступно<br>после регистрации</div>
+    <div class="ar-grid">
+      <div class="arcard"><div class="arcard-num">01</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><div class="arcard-name">Базовые B2B-цены</div><div class="arcard-desc">Актуальные оптовые цены сразу после создания аккаунта.</div><div class="arcard-line"></div></div>
+      <div class="arcard"><div class="arcard-num">02</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 13h6M9 17h6"/></svg></div><div class="arcard-name">Оптовый прайс-лист</div><div class="arcard-desc">Скачать прайс-лист с актуальными ценами и позициями.</div><div class="arcard-line"></div></div>
+      <div class="arcard"><div class="arcard-num">03</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div><div class="arcard-name">Оформление заказа на портале</div><div class="arcard-desc">Заполните веб-форму и оформите заказ напрямую на B2B-портале.</div><div class="arcard-line"></div></div>
+      <div class="arcard"><div class="arcard-num">04</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="arcard-name">Заказ через Excel-прайс</div><div class="arcard-desc">Создайте заявку, заполнив позиции в шаблоне Excel-файла.</div><div class="arcard-line"></div></div>
+      <div class="arcard"><div class="arcard-num">05</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div class="arcard-name">Личный кабинет партнёра</div><div class="arcard-desc">Заказы, документы, данные компании — всё в одном личном кабинете.</div><div class="arcard-line"></div></div>
+      <div class="arcard"><div class="arcard-num">06</div><div class="arcard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div class="arcard-name">Поддержка менеджера</div><div class="arcard-desc">Персональный менеджер поможет с ассортиментом и условиями работы.</div><div class="arcard-line"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STEPS (dark) ═══ -->
+<div class="steps-section">
+  <div class="steps-bg">04</div>
+  <div class="steps-i">
+    <div class="lbl" style="color:rgba(0,90,255,0.9)">Как начать работу</div>
+    <div class="th2w">Подключение<br>к B2B-кабинету</div>
+    <div style="color:rgba(255,255,255,0.45);font-size:14px;margin-top:14px;max-width:560px;line-height:1.7">Весь процесс занимает несколько минут. Оставьте заявку, дождитесь доступа к B2B-кабинету и начинайте оформлять заказы удобным для вас способом.</div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="step-n">01</div>
+        <div class="step-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="step-name">Зарегистрируйтесь на портале</div>
+        <div class="step-desc">Укажите данные компании или ИП и создайте аккаунт на B2B-портале.</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-n">02</div>
+        <div class="step-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+        <div class="step-name">Получите доступ к B2B-кабинету</div>
+        <div class="step-desc">После проверки данных вы получите полный доступ к кабинету партнёра.</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-n">03</div>
+        <div class="step-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+        <div class="step-name">Оформите заказ удобным способом</div>
+        <div class="step-desc">Через портал, Excel-прайс, email или личный кабинет — на выбор партнёра.</div>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-n">04</div>
+        <div class="step-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+        <div class="step-name">Получите поддержку при необходимости</div>
+        <div class="step-desc">Менеджер поможет с ассортиментом, документами и любыми вопросами по работе.</div>
+        <div class="step-line"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TWO WAYS (white) ═══ -->
+<div class="twoways">
+  <div class="twoways-i">
+    <div class="tw-head">
+      <div class="lbl">Два варианта на выбор</div>
+      <div class="th1">Два способа<br>оформить заказ</div>
+      <div style="color:var(--muted);font-size:15px;margin-top:14px;max-width:600px;line-height:1.7">После регистрации вы можете работать с нами так, как удобнее именно вам — оформлять заказы через B2B-портал или загружать заявки через Excel-прайс.</div>
+    </div>
+    <div class="tw-grid">
+      <div class="twcard">
+        <div class="twcard-bg">B2B</div>
+        <div class="twcard-tag">Способ 1</div>
+        <div class="twcard-title">Через<br>B2B-портал</div>
+        <div class="twcard-desc">Удобный интерфейс для работы с каталогом, заказами и документами прямо в браузере.</div>
+        <div class="twcard-list">
+          <div class="twlist-item"><span>Выбор товаров из актуального каталога с ценами</span></div>
+          <div class="twlist-item"><span>Доступ к <strong>личному B2B-кабинету</strong> с историей</span></div>
+          <div class="twlist-item"><span>Автоматическое формирование <strong>счёта на оплату</strong></span></div>
+          <div class="twlist-item"><span>Работа через <strong>личный кабинет партнёра</strong></span></div>
+          <div class="twlist-item"><span>Удобный сайдбар для быстрых повторных закупок</span></div>
+        </div>
+        <div style="margin-top:28px"><a href="#" class="btn-prim">Войти в B2B-портал →</a></div>
+      </div>
+      <div class="twcard" style="background:var(--light)">
+        <div class="twcard-bg" style="color:rgba(0,0,0,0.025)">XLS</div>
+        <div class="twcard-tag alt">Способ 2</div>
+        <div class="twcard-title">Через оптовый<br>прайс-лист</div>
+        <div class="twcard-desc">Скачайте Excel-прайс, заполните нужные позиции и отправьте готовый заказ менеджеру.</div>
+        <div class="twcard-list">
+          <div class="twlist-item"><span>Скачайте файл — заполните список позиций</span></div>
+          <div class="twlist-item"><span>Укажите <strong>количество нужных товаров</strong></span></div>
+          <div class="twlist-item"><span>Заполните <strong>бланк заказа Excel</strong> по шаблону</span></div>
+          <div class="twlist-item"><span>Отправьте <strong>файл на email</strong> вашему партнёру</span></div>
+          <div class="twlist-item"><span>Счёт формируется автоматически после обработки</span></div>
+        </div>
+        <div style="margin-top:28px"><a href="#" class="btn-prim" style="background:var(--text)">Скачать Excel-прайс →</a></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CONDITIONS (light) ═══ -->
+<div class="cond">
+  <div class="cond-i">
+    <div class="lbl">Условия сотрудничества</div>
+    <div class="th1">Базовые и<br>индивидуальные условия</div>
+    <div style="color:var(--muted);font-size:15px;margin-top:14px;max-width:640px;line-height:1.7">Все партнёры начинают на базовых условиях. Расширенные условия, минимальные порог заказа — всё обсуждается с менеджером индивидуально.</div>
+    <div class="cond-grid">
+      <div class="condcard">
+        <div class="condcard-bg">БЗ</div>
+        <div class="condcard-head">
+          <div class="condcard-ico base"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div><div class="condcard-title">Базовые условия</div><div class="condcard-sub">Доступны сразу после регистрации</div></div>
+        </div>
+        <div class="cond-list">
+          <div class="cond-item"><div class="cond-dot b"></div><div class="cond-item-tx">Доступ сразу после создания аккаунта</div></div>
+          <div class="cond-item"><div class="cond-dot b"></div><div class="cond-item-tx">Базовые B2B-цены в каталоге</div></div>
+          <div class="cond-item"><div class="cond-dot b"></div><div class="cond-item-tx">Оптовый прайс-лист на скачивание</div></div>
+          <div class="cond-item"><div class="cond-dot b"></div><div class="cond-item-tx">Заказ через веб-форму B2B-портала</div></div>
+          <div class="cond-item"><div class="cond-dot b"></div><div class="cond-item-tx">Заказ через Excel-файл</div></div>
+        </div>
+      </div>
+      <div class="condcard" style="background:var(--light)">
+        <div class="condcard-bg">ИН</div>
+        <div class="condcard-head">
+          <div class="condcard-ico ind"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2z"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <div><div class="condcard-title">Индивидуальные условия</div><div class="condcard-sub">Согласовываются с менеджером</div></div>
+        </div>
+        <div class="cond-list">
+          <div class="cond-item"><div class="cond-dot d"></div><div class="cond-item-tx">Для крупных регулярных заказов</div></div>
+          <div class="cond-item"><div class="cond-dot d"></div><div class="cond-item-tx">Для региональных партнёров</div></div>
+          <div class="cond-item"><div class="cond-dot d"></div><div class="cond-item-tx">Для крупных постоянных покупателей</div></div>
+          <div class="cond-item"><div class="cond-dot d"></div><div class="cond-item-tx">Условия согласуются индивидуально</div></div>
+          <div class="cond-item"><div class="cond-dot d"></div><div class="cond-item-tx">Договор заключается индивидуально</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ STATS (dark) ═══ -->
+<div class="stats">
+  <div class="stats-bg">∞</div>
+  <div class="stats-i">
+    <div class="stat"><div class="stat-n"><b>20</b>+</div><div class="stat-l">Лет на рынке</div></div>
+    <div class="stat"><div class="stat-n"><b>800</b>+</div><div class="stat-l">Активных партнёров</div></div>
+    <div class="stat"><div class="stat-n"><b>200</b>+</div><div class="stat-l">Товарных позиций</div></div>
+    <div class="stat"><div class="stat-n"><b>100</b>%</div><div class="stat-l">БАД с СГР</div></div>
+  </div>
+</div>
+
+<!-- ═══ WHY US (light) ═══ -->
+<div class="whyus">
+  <div class="whyus-i">
+    <div class="lbl">Наши преимущества</div>
+    <div class="th1">Почему партнёрам удобно<br>работать с BiotechRussia</div>
+    <div class="why-grid">
+      <div class="whycard"><div class="whycard-num">01</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg></div><div class="whycard-name">Быстрая регистрация</div><div class="whycard-desc">Создайте аккаунт за несколько минут и сразу получите доступ к ценам и каталогу.</div><div class="whycard-line"></div></div>
+      <div class="whycard"><div class="whycard-num">02</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M9 13h6M9 17h6"/></svg></div><div class="whycard-name">Оптовый прайс-лист</div><div class="whycard-desc">Актуальные оптовые цены всегда доступны для скачивания в личном кабинете.</div><div class="whycard-line"></div></div>
+      <div class="whycard"><div class="whycard-num">03</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div><div class="whycard-name">Два способа заказа</div><div class="whycard-desc">B2B-портал или Excel-прайс — выбирайте удобный формат для регулярных закупок.</div><div class="whycard-line"></div></div>
+      <div class="whycard"><div class="whycard-num">04</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div class="whycard-name">B2B-кабинет</div><div class="whycard-desc">Все заказы, документы и данные компании в одном удобном личном кабинете.</div><div class="whycard-line"></div></div>
+      <div class="whycard"><div class="whycard-num">05</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div><div class="whycard-name">Поддержка менеджера</div><div class="whycard-desc">Персональный менеджер поможет с ассортиментом, документами и любыми вопросами.</div><div class="whycard-line"></div></div>
+      <div class="whycard"><div class="whycard-num">06</div><div class="whycard-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="whycard-name">Индивидуальные условия</div><div class="whycard-desc">Для регулярных крупных закупок — обсуждаем персональные условия работы.</div><div class="whycard-line"></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HELP / FORM (white) ═══ -->
+<div class="help">
+  <div class="help-i">
+    <div>
+      <div class="help-tag">Нужна помощь?</div>
+      <div class="th2">Нужна помощь<br>перед регистрацией?</div>
+      <div style="color:var(--muted);font-size:14px;margin-top:16px;line-height:1.7;max-width:460px">Если у вас возникли вопросы перед регистрацией, мы поможем разобраться с процессом и подобрать подходящие условия.</div>
+      <div class="help-list">
+        <div class="helpitem"><div class="help-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div><div><div class="help-name">Регистрация</div><div class="help-desc">Поможем пройти регистрацию и создать аккаунт на B2B-портале — доступ к ценам, прайс-листу и кабинету сразу после регистрации.</div></div></div>
+        <div class="helpitem"><div class="help-ico"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div><div class="help-name">Получить консультацию</div><div class="help-desc">Расскажем об условиях работы, ассортименте и ответим на любые вопросы перед началом сотрудничества.</div></div></div>
+      </div>
+      <div style="display:flex;gap:12px;margin-top:28px">
+        <a href="#" class="btn-prim">Зарегистрироваться самостоятельно →</a>
+      </div>
+    </div>
+    <div>
+      <div class="form-card">
+        <div class="form-title">Получить консультацию</div>
+        <div class="form-sub">Заполните форму — менеджер свяжется с вами в течение рабочего дня.</div>
+        <div class="form-row">
+          <div class="field"><label>Имя</label><input type="text" placeholder="Иван Иванов"></div>
+          <div class="field"><label>Компания</label><input type="text" placeholder="ООО «...»"></div>
+        </div>
+        <div class="form-row">
+          <div class="field"><label>Телефон</label><input type="text" placeholder="+7 (___) ___-__-__"></div>
+          <div class="field"><label>Email</label><input type="text" placeholder="email@company.ru"></div>
+        </div>
+        <div class="field"><label>Формат бизнеса</label>
+          <select>
+            <option>Интернет-магазин</option>
+            <option>Розничный магазин</option>
+            <option>Маркетплейс</option>
+            <option>Фитнес-клуб / студия</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <button class="form-btn">Получить консультацию →</button>
+        <div class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CTA BAND (blue) ═══ -->
+<div class="cta">
+  <div class="cta-bg">B2B</div>
+  <div class="cta-i">
+    <div>
+      <div class="lbl" style="color:rgba(255,255,255,0.6)">Начните прямо сейчас</div>
+      <div class="cta-h">Начните закупки<br>через B2B-портал<br>BiotechRussia</div>
+      <div class="cta-d">Зарегистрируйтесь как партнёр, получите доступ к базовым B2B-ценам и оптовому прайс-листу, оформляйте заказы удобным способом — через B2B-портал или Excel-файл.</div>
+      <div class="cta-btns">
+        <a href="#" class="btn-prim" style="background:#fff;color:var(--blue)">Зарегистрироваться и узнать оптовые цены →</a>
+        <a href="#" class="btn-sec" style="border-color:rgba(255,255,255,0.3)">Войти в B2B-портал</a>
+      </div>
+    </div>
+    <div class="cta-benefits">
+      <div class="ctab"><div class="ctab-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><div><div class="ctab-name">B2B-кабинет</div><div class="ctab-sub">Личный кабинет партнёра</div></div></div>
+      <div class="ctab"><div class="ctab-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87L18.18 21 12 17.77 5.82 21 7 14.14l-5-4.87 6.91-1.01L12 2z"/></svg></div><div><div class="ctab-name">Оптовые цены</div><div class="ctab-sub">Сразу после регистрации</div></div></div>
+      <div class="ctab"><div class="ctab-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg></div><div><div class="ctab-name">Прайс-лист</div><div class="ctab-sub">Excel-файл для скачивания</div></div></div>
+      <div class="ctab"><div class="ctab-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><div><div class="ctab-name">Excel-заказ</div><div class="ctab-sub">Загрузка заявки файлом</div></div></div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-i">
+    <div class="f-logo">Biotech<b>Russia</b></div>
+    <div class="f-copy">© 2024 ООО «БиотекРус». Все права защищены.</div>
+  </div>
+</footer>
+
+</body>
+</html>
